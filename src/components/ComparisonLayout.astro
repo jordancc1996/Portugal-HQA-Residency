@@ -4,22 +4,16 @@ import HeroBanner from './HeroBanner.astro';
 import CompareTable from './CompareTable.astro';
 import ComparisonClusterNav from './ComparisonClusterNav.astro';
 import IntakeForm from './IntakeForm.astro';
+import OfficialFacts from './OfficialFacts.astro';
 import RequirementsIntakeCta from './RequirementsIntakeCta.astro';
+import { comparisons } from '../data/comparisons';
 import type { FaqEntry } from '../lib/seo';
 import { comparingOptionsField } from '../lib/intake-context';
-
-interface CompareRow {
-  aspect: string;
-  hqa: string;
-  other: string;
-}
 
 interface Props {
   title: string;
   metaDescription: string;
   crumbLabel: string;
-  otherLabel: string;
-  rows: CompareRow[];
   current: string;
   faqItems: FaqEntry[];
   image: string;
@@ -35,8 +29,6 @@ const {
   title,
   metaDescription,
   crumbLabel,
-  otherLabel,
-  rows,
   current,
   faqItems,
   image,
@@ -47,6 +39,11 @@ const {
   dividerHeading,
   dividerCopy,
 } = Astro.props;
+const comparison = comparisons[current];
+if (!comparison) {
+  throw new Error(`No comparison data for ${current}`);
+}
+const { otherLabel, rows, factIds } = comparison;
 const metaTitle = `${title} | Portugal HQA Residency`;
 const breadcrumbs = [
   { href: '/', label: 'Home' },
@@ -73,6 +70,7 @@ const breadcrumbs = [
         <section>
           <h2 class="editorial-heading">Side by side</h2>
           <CompareTable otherLabel={otherLabel} rows={rows} />
+          <OfficialFacts heading="Official HQA figures" ids={factIds} class="max-w-3xl" />
         </section>
       </div>
     </div>
