@@ -12,7 +12,7 @@ requirements (hub overview) ≠ eligibility (who qualifies) ≠ documents (filin
 
 Site split for the financial cluster (do not collapse these into one slug):
 
-cost (state and professional fees) ≠ investment (no capital subscription; salary/subsistence are not a buy-in) ≠ tax (tax residency after you live here) | amount ≈ financial-requirement (do not use as a primary; point to eligibility subsistence or to cost fees by context) | minimum-investment ≈ Golden Visa capital ticket (owned by vs-golden-visa, not by HQA investment)
+cost (state and professional fees) ≠ investment (no capital subscription; salary/subsistence are not a buy-in) ≠ tax (tax residency after you live here) | amount ≈ financial-requirement (do not use as a primary; point to eligibility subsistence or to cost fees by context) | minimum-investment ≈ Golden Visa capital ticket (owned by vs-golden-visa, not by HQA investment) | investment (legal answer: no capital subscription) ≠ investment-program (private program packages and their prices)
 
 Site split for the process cluster (do not collapse these into one slug):
 
@@ -52,6 +52,7 @@ vs-golden-visa ≠ vs-d7 ≠ vs-d2 ≠ vs-digital-nomad-visa ≠ vs-tech-visa �
 | portugal-hqa-visa-residency-requirements | Portugal HQA Visa Residency Requirements - After Approval | cluster spoke | Portugal HQA visa residency requirements | published |
 | portugal-hqa-visa-cost | Portugal HQA Visa Cost - Fees and Professional Spend | cluster hub | Portugal HQA visa cost | published |
 | portugal-hqa-visa-investment | Portugal HQA Visa Investment - No Capital Subscription | cluster spoke | Portugal HQA visa investment | published |
+| portugal-hqa-investment-program | Portugal HQA Investment Program - What the Law Requires | cluster spoke | Portugal HQA investment program | published |
 | portugal-hqa-visa-tax | Portugal HQA Visa Tax - Residence and Filing | cluster spoke | Portugal HQA visa tax | published |
 | portugal-hqa-visa-application | Portugal HQA Visa Application - Step-by-Step Filing | cluster hub | Portugal HQA visa application | published |
 | portugal-hqa-visa-processing-time | Portugal HQA Visa Processing Time - What Affects Speed | cluster spoke | Portugal HQA visa processing time | published |

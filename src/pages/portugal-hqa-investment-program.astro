@@ -1,0 +1,202 @@
+---
+import Layout from '../layouts/Layout.astro';
+import IntakeForm from '../components/IntakeForm.astro';
+import { estimatedTimelineField } from '../lib/intake-context';
+import HeroBanner from '../components/HeroBanner.astro';
+import FinancialClusterNav from '../components/FinancialClusterNav.astro';
+import OfficialFacts from '../components/OfficialFacts.astro';
+
+const title = 'Portugal HQA Investment Program - What the Law Requires';
+const metaTitle = `${title} | Portugal HQA Residency`;
+const metaDescription =
+  'Portugal HQA investment program prices, often quoted at €175,000, are not set by law. Compare what the legal route requires with what a program fee buys.';
+
+const faqItems = [
+  {
+    question: 'Is €175,000 the legal minimum investment for the Portugal HQA visa?',
+    answer:
+      'No. Portuguese law sets no investment amount for highly qualified activity residence. €175,000 is a price commonly quoted by private programs.',
+  },
+  {
+    question: 'Is an HQA investment program a government program?',
+    answer:
+      'No. The residence route comes from Lei 23/2007. Programs are private services built on that route, even when they work with public universities or municipalities.',
+  },
+  {
+    question: 'Can I apply for the HQA visa without an investment program?',
+    answer:
+      'Yes, if you have a qualifying role and a host in Portugal, such as an employer, university, or research center. The tests are on the HQA visa requirements page.',
+  },
+  {
+    question: 'Is the money refunded if my visa is refused?',
+    answer: 'Only if your contract says so. Refund terms vary by program and are not set by law.',
+  },
+  {
+    question: 'Does an investment program make processing faster?',
+    answer:
+      'gov.pt lists a 30-day decision period for this residence visa, whoever prepares the file. A program can prepare the file quickly, but it does not decide it.',
+  },
+];
+---
+
+<Layout title={metaTitle} description={metaDescription} faqItems={faqItems}>
+  <article>
+    <header>
+      <HeroBanner
+        image="/images/portugal-hqa-investment-program-lisbon.jpg"
+        alt="Red-tiled rooftops of Lisbon's Alfama district below the dome of the National Pantheon"
+        title={title}
+        items={[
+          { href: '/', label: 'Home' },
+          { href: '/portugal-hqa-visa', label: 'Portugal HQA Visa' },
+          { href: '/portugal-hqa-visa-cost', label: 'Cost' },
+          { label: 'Investment programs' },
+        ]}
+      />
+      <div class="bg-background">
+        <div class="site-container py-24 md:py-32">
+          <p class="max-w-3xl">
+            A Portugal HQA investment program is a private package, often priced at €175,000, built on a residence route whose law sets no capital investment. The program sells a structure: a Portuguese company, a research or innovation project, and the paperwork that turns them into a highly qualified activity file. The legal route underneath is the one described on
+            <a href="/portugal-hqa-visa-investment" class="inline-link">HQA visa investment</a>,
+            where the answer to “how much must I invest” is nothing. This page explains what you pay a program for, and what no program can buy.
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <div class="bg-background-alt">
+      <div class="site-container max-w-3xl py-24 md:py-32">
+        <section>
+          <h2 class="editorial-heading">What an HQA investment program is</h2>
+          <p class="mt-6">
+            Portugal grants residence for highly qualified activity under Lei 23/2007, which defines it as work that needs specialized technical skills or an appropriate qualification, usually at degree level. The law looks for a role and a host: an employment contract or promise of contract, a service contract, or an invitation from a research center. It does not set an investment amount.
+          </p>
+          <p class="mt-4">
+            Investment programs are a commercial answer for applicants who have capital but no Portuguese employer. A typical program forms a Portuguese company for the applicant, funds a research or innovation project with a university, polytechnic, or incubator, and uses that arrangement to supply the role and host documents the file needs. The price is the program’s price. It is not a government fee, and it does not appear in any statute.
+          </p>
+        </section>
+
+        <section class="mt-24">
+          <h2 class="editorial-heading">What the law requires and what a program adds</h2>
+          <p class="mt-6">
+            Read the left column as the legal test and the right column as the service you are buying.
+          </p>
+          <div class="compare-scroll mt-10">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th scope="col">Point</th>
+                  <th scope="col">What the law requires</th>
+                  <th scope="col">What a program adds</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Capital investment</td>
+                  <td>None</td>
+                  <td>A program price, commonly quoted at €175,000</td>
+                </tr>
+                <tr>
+                  <td>Role</td>
+                  <td>A highly qualified activity that matches your qualifications</td>
+                  <td>A position in the company or project the program sets up</td>
+                </tr>
+                <tr>
+                  <td>Host</td>
+                  <td>An employer, university, research center, or other host in Portugal</td>
+                  <td>A Portuguese company and a partner institution arranged by the program</td>
+                </tr>
+                <tr>
+                  <td>Pay</td>
+                  <td>For employed files, annual pay of at least 1.5 times the national average gross annual salary, or 3 times the IAS</td>
+                  <td>The same test still applies if the file is lodged as employed work</td>
+                </tr>
+                <tr>
+                  <td>State fees</td>
+                  <td>Set by AIMA. gov.pt lists no consular fee for this visa</td>
+                  <td>Some programs include them in the price. The amounts do not change</td>
+                </tr>
+                <tr>
+                  <td>Decision</td>
+                  <td>The consulate decides the visa and AIMA decides the residence permit</td>
+                  <td>No program can decide or guarantee the outcome</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <OfficialFacts heading="Official figures" ids={['hqa-salary-floor', 'consular-visa-fee', 'residence-permit-fee', 'visa-decision-period']} />
+        </section>
+
+        <section class="mt-24">
+          <h2 class="editorial-heading">What program prices usually cover</h2>
+          <p class="mt-6">
+            Program brochures differ, so read the contract, not the summary. Across published offers, prices are commonly said to include forming the Portuguese company, funding the research or innovation project with the partner institution, preparing the visa and residence file, and some government fees. Fees for a spouse or children are often charged on top, at a per-person rate.
+          </p>
+          <p class="mt-4">
+            Some programs also advertise that you keep all of the company and its intellectual property, that the startup does not have to succeed or earn revenue, or that the price is refunded if the application is refused. Treat each of these as a contract term to verify, not as a feature of Portuguese law.
+          </p>
+        </section>
+
+        <section class="mt-24">
+          <h2 class="editorial-heading">What no program can do</h2>
+          <p class="mt-6">
+            A program cannot guarantee approval. The consulate decides the visa and AIMA decides the residence permit, and both apply the same tests to every file. A program cannot lower the state fees, shorten the legal decision period, or waive the role, qualification, criminal-record, and subsistence checks.
+          </p>
+          <p class="mt-4">
+            It also cannot change what happens after the card is issued. Stay rules, renewal, permanent residence, and citizenship follow the same statutes for every holder. Read
+            <a href="/portugal-hqa-visa-residency-requirements" class="inline-link">HQA visa residency requirements</a>
+            and
+            <a href="/portugal-hqa-visa-citizenship" class="inline-link">HQA visa citizenship</a>
+            before you rely on any timeline in a brochure.
+          </p>
+        </section>
+
+        <section class="mt-24">
+          <h2 class="editorial-heading">Questions to ask before you pay</h2>
+          <p class="mt-6">
+            Ask for written answers to each of these before you sign anything.
+          </p>
+          <ul class="mt-6 list-disc space-y-3 pl-6">
+            <li>Who receives the money, and is any of it held in escrow until the visa is issued?</li>
+            <li>What is refunded, and when, if the visa or the residence permit is refused?</li>
+            <li>Who owns the Portuguese company, its shares, and its intellectual property?</li>
+            <li>What must the company or project do each year, and what happens to your residence if it stops?</li>
+            <li>What does renewal require from you and from the program, and what does it cost?</li>
+            <li>Which fees are included, and which are charged per family member?</li>
+            <li>Can your own lawyer review the contract before you sign?</li>
+          </ul>
+          <p class="mt-6">
+            If a program will not answer these in writing, that is your answer. An independent
+            <a href="/portugal-hqa-visa-lawyer" class="inline-link">HQA visa lawyer</a>
+            can review the contract, and the state fees are on
+            <a href="/portugal-hqa-visa-cost" class="inline-link">HQA visa cost</a>.
+          </p>
+        </section>
+
+        <section class="mt-24" aria-label="Investment program questions">
+          {
+            faqItems.map((item) => (
+              <div class="mt-10 border-t border-border pt-8 first:mt-0 first:border-t-0 first:pt-0">
+                <p class="font-sans text-base font-semibold text-text-primary">{item.question}</p>
+                <p class="mt-4">{item.answer}</p>
+              </div>
+            ))
+          }
+        </section>
+
+        <FinancialClusterNav current="/portugal-hqa-investment-program" />
+      </div>
+    </div>
+
+    <section class="bg-cta-tint">
+      <div class="site-container flex flex-col items-start gap-6 py-24 md:py-32">
+        <h2 class="max-w-3xl">Read the contract before the brochure</h2>
+        <p class="max-w-2xl">
+          This page is informational. It is not legal, tax, or immigration advice. An advisor can tell you whether your plan fits a Portuguese host file or needs a different route.
+        </p>
+        {/* TODO: no backend yet */}
+        <IntakeForm source="/portugal-hqa-investment-program" contextField={estimatedTimelineField('When would you start a Portuguese role?')} />
+      </div>
+    </section>
+  </article>
+</Layout>

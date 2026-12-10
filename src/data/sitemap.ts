@@ -29,6 +29,7 @@ export const requirementsCluster: SitemapLink[] = [
 export const financialCluster: SitemapLink[] = [
   { href: '/portugal-hqa-visa-cost', label: 'Fees and spend', role: 'hub' },
   { href: '/portugal-hqa-visa-investment', label: 'Investment and capital', role: 'spoke' },
+  { href: '/portugal-hqa-investment-program', label: 'Investment programs', role: 'spoke' },
   { href: '/portugal-hqa-visa-tax', label: 'Tax residency', role: 'spoke' },
 ];
 

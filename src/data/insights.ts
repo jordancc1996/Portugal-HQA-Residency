@@ -148,6 +148,16 @@ export const insightGroups: InsightGroup[] = [
         previewAlt: 'Street-level farmácia and shopfront on a tiled Portuguese house with iron balconies',
       },
       {
+        href: '/portugal-hqa-investment-program',
+        title: 'Portugal HQA Investment Program - What the Law Requires',
+        description:
+          'Portugal HQA investment program prices, often quoted at €175,000, are not set by law. Compare what the legal route requires with what a program fee buys.',
+        category: 'Cost',
+        updated: '2026-12-10',
+        previewImage: '/images/portugal-hqa-investment-program-preview.webp',
+        previewAlt: "Red-tiled rooftops of Lisbon's Alfama district below the dome of the National Pantheon",
+      },
+      {
         href: '/portugal-hqa-visa-tax',
         title: 'Portugal HQA Visa Tax - Residence and Filing',
         description:
