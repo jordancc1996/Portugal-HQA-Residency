@@ -20,9 +20,7 @@ const facts = getFacts(ids);
           <dt>{fact.label}</dt>
           <dd>
             {fact.value !== null ? (
-              <p class="official-facts__value">
-                {fact.value} {fact.unit}
-              </p>
+              <p class="official-facts__value">{fact.unit ? `${fact.value} ${fact.unit}` : fact.value}</p>
             ) : (
               <p class="official-facts__value">
                 <em>Not confirmed on this page</em>
