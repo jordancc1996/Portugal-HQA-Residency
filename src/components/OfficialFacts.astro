@@ -1,0 +1,99 @@
+---
+import { formatRetrievedOn, getFacts, type OfficialFactId } from '../data/official-facts';
+
+interface Props {
+  ids: OfficialFactId[];
+  heading?: string;
+  class?: string;
+}
+
+const { ids, heading = 'Official figures', class: className } = Astro.props;
+const facts = getFacts(ids);
+---
+
+<aside class:list={['official-facts', className]}>
+  <p class="official-facts__heading">{heading}</p>
+  <dl>
+    {
+      facts.map((fact) => (
+        <div class="official-facts__item">
+          <dt>{fact.label}</dt>
+          <dd>
+            {fact.value !== null ? (
+              <p class="official-facts__value">
+                {fact.value} {fact.unit}
+              </p>
+            ) : (
+              <p class="official-facts__value">
+                <em>Not confirmed on this page</em>
+              </p>
+            )}
+            {fact.value !== null && fact.retrievedOn !== null ? (
+              <p class="official-facts__meta">
+                {fact.appliesTo}. Source: <a href={fact.sourceUrl} class="inline-link" target="_blank" rel="noopener">{fact.sourceName}</a>. Checked {formatRetrievedOn(fact.retrievedOn)}.
+              </p>
+            ) : (
+              <p class="official-facts__meta">
+                {fact.appliesTo}. Check the current figure at <a href={fact.sourceUrl} class="inline-link" target="_blank" rel="noopener">{fact.sourceName}</a>.
+              </p>
+            )}
+          </dd>
+        </div>
+      ))
+    }
+  </dl>
+</aside>
+
+<style>
+  .official-facts {
+    margin-top: 2.5rem;
+    padding: 1.5rem 0;
+    border-top: 1px solid #d6d6d6;
+    border-bottom: 1px solid #d6d6d6;
+  }
+
+  .official-facts__heading {
+    margin: 0;
+    color: #111111;
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    line-height: 1.4;
+    text-transform: uppercase;
+  }
+
+  .official-facts dl {
+    margin: 1.25rem 0 0;
+  }
+
+  .official-facts__item + .official-facts__item {
+    margin-top: 1.25rem;
+  }
+
+  .official-facts dt {
+    margin: 0;
+    color: #111111;
+  }
+
+  .official-facts dd,
+  .official-facts__value,
+  .official-facts__meta {
+    margin: 0;
+  }
+
+  .official-facts__value {
+    margin-top: 0.35rem;
+    color: #111111;
+  }
+
+  .official-facts em {
+    font-style: italic;
+  }
+
+  .official-facts__meta {
+    margin-top: 0.35rem;
+    color: #666666;
+    font-size: 0.875rem;
+    line-height: 1.6;
+  }
+</style>

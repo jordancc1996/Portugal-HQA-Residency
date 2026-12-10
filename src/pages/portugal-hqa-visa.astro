@@ -4,6 +4,7 @@ import IntakeForm from '../components/IntakeForm.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
 import RequirementsIntakeCta from '../components/RequirementsIntakeCta.astro';
 import { clusterHubs, glanceSpokes } from '../data/sitemap';
+import OfficialFacts from '../components/OfficialFacts.astro';
 
 const title = 'Portugal HQA Visa - Highly Qualified Activity Residence';
 const metaTitle = `${title} | Portugal HQA Residency`;
@@ -155,6 +156,7 @@ const glance = [
             <p class="mt-6" data-scroll-reveal>
               Use these summaries as a map. Each item opens the full page for tests, figures, and caveats. Figures change. Confirm current AIMA and consular instructions before you file.
             </p>
+            <OfficialFacts ids={['hqa-salary-floor', 'consular-visa-fee', 'residence-permit-fee']} />
             <div class="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2">
               {
                 glance.map((item) => (

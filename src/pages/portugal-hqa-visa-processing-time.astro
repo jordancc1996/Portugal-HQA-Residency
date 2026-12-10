@@ -5,6 +5,7 @@ import { processingStageField } from '../lib/intake-context';
 import HeroBanner from '../components/HeroBanner.astro';
 import RequirementsIntakeCta from '../components/RequirementsIntakeCta.astro';
 import ProcessClusterNav from '../components/ProcessClusterNav.astro';
+import OfficialFacts from '../components/OfficialFacts.astro';
 
 const title = 'Portugal HQA Visa Processing Time - What Affects Speed';
 const metaTitle = `${title} | Portugal HQA Residency`;
@@ -47,6 +48,7 @@ const metaDescription =
           <p class="mt-4">
             A published legal maximum, where one exists, is not the same as the practical wait. Treat any “average months” on a forum as anecdote.
           </p>
+          <OfficialFacts ids={['visa-decision-period']} heading="What is official" />
         </section>
       </div>
     </div>

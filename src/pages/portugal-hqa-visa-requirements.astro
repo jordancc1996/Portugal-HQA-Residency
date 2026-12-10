@@ -2,6 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import HeroBanner from '../components/HeroBanner.astro';
 import RequirementsIntakeCta from '../components/RequirementsIntakeCta.astro';
+import OfficialFacts from '../components/OfficialFacts.astro';
 
 const title = 'Portugal HQA Visa Requirements - Role, Host, and Stay';
 const metaTitle = `${title} | Portugal HQA Residency`;
@@ -69,6 +70,7 @@ const requirementItems = [
               ))
             }
           </dl>
+          <OfficialFacts ids={['hqa-salary-floor', 'consular-visa-fee', 'residence-permit-fee']} />
         </section>
         </div>
       </div>
