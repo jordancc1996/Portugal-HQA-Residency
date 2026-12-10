@@ -34,8 +34,8 @@ export const officialFacts: OfficialFact[] = [
   {
     id: 'consular-visa-fee',
     label: 'Consular residence visa fee',
-    value: '0',
-    unit: 'EUR. gov.pt lists this residence visa as free of charge',
+    value: 'No consular fee for this visa',
+    unit: '',
     sourceUrl: 'https://www.gov.pt/servicos/pedir-um-visto-de-residencia-para-o-exercicio-de-atividade-de-investigacao-ou-altamente-qualificada',
     sourceName: 'gov.pt',
     retrievedOn: '2026-12-10',
