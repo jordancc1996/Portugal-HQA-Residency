@@ -34,7 +34,7 @@ permanent-residency (later residence status after legal stay) ≠ citizenship (n
 
 Site split for professional support (do not collapse these into one slug):
 
-lawyer (legal advice / representation) ≠ consultant (process and document logistics) | for-americans (US passport and tax overlay; not a separate HQA product) ≠ for-h1b-holders (H-1B status overlay; not a separate HQA product; not the Americans tax page) ≠ alternatives-to-h1b-visas (US visa-alternative query; not the H-1B audience overlay)
+lawyer (legal advice / representation) ≠ consultant (process and document logistics) ≠ provider (sells a ready-made HQA package and is a party to the contract) | for-americans (US passport and tax overlay; not a separate HQA product) ≠ for-h1b-holders (H-1B status overlay; not a separate HQA product; not the Americans tax page) ≠ alternatives-to-h1b-visas (US visa-alternative query; not the H-1B audience overlay)
 
 Site split for comparisons (do not collapse these into one slug):
 
@@ -72,6 +72,7 @@ vs-golden-visa ≠ vs-d7 ≠ vs-d2 ≠ vs-digital-nomad-visa ≠ vs-tech-visa �
 | alternatives-to-h1b-visas-portugal-hqa | Alternatives to H-1B Visas: The Portugal HQA Program | audience | alternatives to H-1B visas | published |
 | portugal-hqa-visa-lawyer | Portugal HQA Visa Lawyer - When Legal Counsel Helps | professional hub | Portugal HQA visa lawyer | published |
 | portugal-hqa-visa-consultant | Portugal HQA Visa Consultant - Lawyer Versus Process Support | professional spoke | Portugal HQA visa consultant | published |
+| portugal-hqa-visa-provider | Portugal HQA Visa Provider - How to Choose and What to Avoid | professional spoke | Portugal HQA visa provider | published |
 | portugal-hqa-visa-vs-golden-visa | Portugal HQA Visa vs Golden Visa - Host Route or Capital Route | comparison hub | Portugal HQA visa vs Golden Visa | published |
 | portugal-hqa-visa-vs-d7 | Portugal HQA Visa vs D7 - Host Route or Passive Income | comparison spoke | Portugal HQA visa vs D7 | published |
 | portugal-hqa-visa-vs-d2 | Portugal HQA Visa vs D2 - Qualified Activity or Entrepreneurship | comparison spoke | Portugal HQA visa vs D2 | published |

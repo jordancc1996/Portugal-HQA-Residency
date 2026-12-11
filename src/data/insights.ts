@@ -323,6 +323,16 @@ export const insightGroups: InsightGroup[] = [
         previewImage: '/images/portugal-hqa-visa-consultant-preview.webp',
         previewAlt: 'Lisbon square lined with pastel apartment buildings, cafe tables, and a cloudy sky',
       },
+      {
+        href: '/portugal-hqa-visa-provider',
+        title: 'Portugal HQA Visa Provider - How to Choose and What to Avoid',
+        description:
+          'Portugal HQA visa provider choice comes down to the contract. Use 7 checks on refunds, ownership, escrow, and claims before you pay for any HQA package.',
+        category: 'Professional',
+        updated: '2026-12-11',
+        previewImage: '/images/portugal-hqa-visa-provider-preview.webp',
+        previewAlt: 'Pastel houses and red-tiled roofs stepping down a Lisbon hillside, with a white dome on the skyline',
+      },
     ],
   },
   {

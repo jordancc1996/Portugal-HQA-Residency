@@ -64,6 +64,7 @@ export const longTermCluster: SitemapLink[] = [
 export const professionalCluster: SitemapLink[] = [
   { href: '/portugal-hqa-visa-lawyer', label: 'Lawyer', role: 'hub' },
   { href: '/portugal-hqa-visa-consultant', label: 'Consultant', role: 'spoke' },
+  { href: '/portugal-hqa-visa-provider', label: 'Provider', role: 'spoke' },
 ];
 
 /** HQA versus other Portuguese or EU residence headings. */

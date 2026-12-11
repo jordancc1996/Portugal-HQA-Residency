@@ -1,0 +1,172 @@
+---
+import Layout from '../layouts/Layout.astro';
+import IntakeForm from '../components/IntakeForm.astro';
+import HeroBanner from '../components/HeroBanner.astro';
+import OfficialFacts from '../components/OfficialFacts.astro';
+import ProfessionalClusterNav from '../components/ProfessionalClusterNav.astro';
+
+const title = 'Portugal HQA Visa Provider - How to Choose and What to Avoid';
+const metaTitle = `${title} | Portugal HQA Residency`;
+const metaDescription =
+  'Portugal HQA visa provider choice comes down to the contract. Use 7 checks on refunds, ownership, escrow, and claims before you pay for any HQA package.';
+
+const faqItems = [
+  {
+    question: 'Do I need a provider to apply for the Portugal HQA visa?',
+    answer:
+      'No. If you have a qualifying role and a host in Portugal, you can apply without one. A provider is only one way to supply the role and host.',
+  },
+  {
+    question: 'Is a provider the same as an immigration lawyer?',
+    answer:
+      'No. A provider sells a package and is a party to your contract. A lawyer gives legal advice and can review that contract for you.',
+  },
+  {
+    question: 'Can a provider guarantee my HQA visa?',
+    answer:
+      'No. The consulate decides the visa and AIMA decides the residence permit. A guarantee is usually a refund term, so read what the contract refunds.',
+  },
+  {
+    question: 'How do I know if a provider is legitimate?',
+    answer:
+      'Ask for the legal basis, the contract, and the payment terms in writing, and check any official claim against gov.pt, AIMA, or the consulate.',
+  },
+  {
+    question: 'Are provider fees the same as government fees?',
+    answer:
+      'No. Provider fees are set by the provider. Government fees are set by AIMA, and gov.pt lists no consular fee for this visa.',
+  },
+];
+---
+
+<Layout title={metaTitle} description={metaDescription} faqItems={faqItems}>
+  <article>
+    <header>
+      <HeroBanner
+        image="/images/portugal-hqa-visa-provider.jpg"
+        alt="Pastel houses and red-tiled roofs stepping down a Lisbon hillside, with a white dome on the skyline"
+        title={title}
+        position="object-[center_70%]"
+        items={[
+          { href: '/', label: 'Home' },
+          { href: '/portugal-hqa-visa', label: 'Portugal HQA Visa' },
+          { href: '/portugal-hqa-visa-lawyer', label: 'Lawyer' },
+          { label: 'Provider' },
+        ]}
+      />
+      <div class="bg-background">
+        <div class="site-container py-24 md:py-32">
+          <p class="max-w-3xl">
+            A Portugal HQA visa provider sells a package built on a public residence route, so choosing one means judging a contract, not a visa. The route itself is official, as
+            <a href="/is-portugal-hqa-visa-legitimate" class="inline-link">Is the Portugal HQA visa legitimate</a>
+            explains. What varies from one provider to the next is what you pay, what you own, and what happens if something goes wrong. This page gives you seven checks to run before you pay anyone.
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <div class="bg-background-alt">
+      <div class="site-container max-w-3xl py-24 md:py-32">
+        <section>
+          <h2 class="editorial-heading">What a provider sells</h2>
+          <p class="mt-6">
+            A provider sells a finished structure: usually a Portuguese company, a research or innovation project with a partner institution, and the preparation of the visa and residence file. The price and contents are set by the provider, not by law.
+            <a href="/portugal-hqa-investment-program" class="inline-link">Portugal HQA investment program</a>
+            sets out what the law requires next to what a program adds.
+          </p>
+          <p class="mt-4">
+            A provider is not the same as a consultant or a lawyer. A
+            <a href="/portugal-hqa-visa-consultant" class="inline-link">consultant</a>
+            helps you move your own file through the process. A
+            <a href="/portugal-hqa-visa-lawyer" class="inline-link">lawyer</a>
+            gives legal advice and can review a provider’s contract on your behalf. A provider is the other party to that contract, so its advice about the contract is not independent.
+          </p>
+        </section>
+
+        <section class="mt-24">
+          <h2 class="editorial-heading">Seven checks before you pay</h2>
+          <ol class="mt-6 list-decimal space-y-4 pl-6">
+            <li>
+              <strong>The legal basis in writing.</strong> Ask which articles of Lei 23/2007 the file will rely on and how your role meets the highly qualified activity test. A provider that cannot answer is selling a brand, not a file.
+            </li>
+            <li>
+              <strong>Who holds the money.</strong> Find out which company receives each payment, in which country, and whether any of it is held in escrow until the visa is issued.
+            </li>
+            <li>
+              <strong>The refund terms.</strong> Read what is refunded, how much, and by when if the visa or the residence permit is refused. A refund promise that is not in the contract does not exist.
+            </li>
+            <li>
+              <strong>Ownership.</strong> Confirm who owns the Portuguese company, its shares, and any intellectual property the project creates, and what happens to them if you leave.
+            </li>
+            <li>
+              <strong>Yearly obligations.</strong> Ask what the company or project must do each year, who pays for it, and what happens to your residence if it stops.
+            </li>
+            <li>
+              <strong>Renewal.</strong> Ask what the provider does at renewal, what it costs, and whether the support ends at the first card.
+            </li>
+            <li>
+              <strong>Family fees.</strong> Get the price for each spouse or child in writing, and check which state fees are included. The official amounts are below.
+            </li>
+          </ol>
+          <OfficialFacts heading="Official figures" ids={['consular-visa-fee', 'residence-permit-fee', 'visa-decision-period']} />
+        </section>
+
+        <section class="mt-24">
+          <h2 class="editorial-heading">Red flags</h2>
+          <p class="mt-6">
+            Watch for these in the sales process and in the contract.
+          </p>
+          <ul class="mt-6 list-disc space-y-3 pl-6">
+            <li>A promise of guaranteed approval. Only the consulate and AIMA decide.</li>
+            <li>Pressure to sign or pay within days, or a discount that is about to expire.</li>
+            <li>No written contract, or a contract you cannot read and no translation on offer.</li>
+            <li>A claim to be the official or only government-approved HQA provider. No company decides HQA files.</li>
+            <li>A refusal to let your own lawyer review the contract.</li>
+            <li>A promise of a residence card, not just a visa decision, within 30 days.</li>
+          </ul>
+          <p class="mt-6">
+            One of these is a reason to slow down. Two or more is a reason to walk away.
+          </p>
+        </section>
+
+        <section class="mt-24">
+          <h2 class="editorial-heading">Questions for the first call</h2>
+          <ul class="mt-6 list-disc space-y-3 pl-6">
+            <li>Which part of the price is your fee, and which part funds the company or project?</li>
+            <li>How many files like mine have you lodged, and how many were refused?</li>
+            <li>Who will prepare and sign my file, and are they qualified to give legal advice?</li>
+            <li>What do I own on day one, and what do I own if I leave the program?</li>
+            <li>Can I see the full contract before I pay a deposit?</li>
+          </ul>
+          <p class="mt-6">
+            Write down the answers and compare them with the contract. Where they differ, the contract is what counts.
+          </p>
+        </section>
+
+        <section class="mt-24" aria-label="Provider questions">
+          {
+            faqItems.map((item) => (
+              <div class="mt-10 border-t border-border pt-8 first:mt-0 first:border-t-0 first:pt-0">
+                <p class="font-sans text-base font-semibold text-text-primary">{item.question}</p>
+                <p class="mt-4">{item.answer}</p>
+              </div>
+            ))
+          }
+        </section>
+
+        <ProfessionalClusterNav current="/portugal-hqa-visa-provider" />
+      </div>
+    </div>
+
+    <section class="bg-cta-tint">
+      <div class="site-container flex flex-col items-start gap-6 py-24 md:py-32">
+        <h2 class="max-w-3xl">Have the contract reviewed before you pay</h2>
+        <p class="max-w-2xl">
+          This page is informational. It is not legal, tax, or immigration advice. An advisor can help you compare a provider’s offer with what the law requires.
+        </p>
+        {/* TODO: no backend yet */}
+        <IntakeForm source="/portugal-hqa-visa-provider" simple />
+      </div>
+    </section>
+  </article>
+</Layout>
