@@ -6,6 +6,8 @@ Site domain: pending client confirmation.
 
 guide ≈ overview ≈ explained ≈ how-it-works ≈ complete-guide ≈ what-is | investment-visa ≈ investor-visa | hqa ≈ highly-qualified-activity (abbreviation only; do not treat the official-name explainer as the program guide)
 
+legitimate ≈ legit ≈ scam ≈ official (owned by is-portugal-hqa-visa-legitimate; Article 90 page keeps the legal detail; investment-program page keeps package prices)
+
 Site split for the requirements cluster (do not collapse these into one slug):
 
 requirements (hub overview) ≠ eligibility (who qualifies) ≠ documents (filing checklist) ≠ residency-requirements (post-approval stay) | qualifications ≈ criteria (admission tests only; ownership stays on eligibility, not on the hub)
@@ -45,6 +47,7 @@ vs-golden-visa ≠ vs-d7 ≠ vs-d2 ≠ vs-digital-nomad-visa ≠ vs-tech-visa �
 | portugal-hqa-visa | Portugal HQA Visa - Highly Qualified Activity Residence | pillar | Portugal HQA visa | published |
 | portugal-highly-qualified-activity-visa | Portugal Highly Qualified Activity Visa - Official Name and Meaning | variant explainer | Portugal Highly Qualified Activity visa | published |
 | portugal-article-90-residence-permit | Portugal Article 90 Residence Permit - Legal Basis for HQA | legal variant | Portugal Article 90 residence permit | published |
+| is-portugal-hqa-visa-legitimate | Is the Portugal HQA Visa Legitimate - What the Law Says | legal variant | is the Portugal HQA visa legitimate | published |
 | portugal-research-visa | Portugal Research Visa - Hosted Highly Qualified Research | intent variant | Portugal research visa | published |
 | portugal-hqa-visa-requirements | Portugal HQA Visa Requirements - Role, Host, and Stay | cluster hub | Portugal HQA visa requirements | published |
 | portugal-hqa-visa-eligibility | Portugal HQA Visa Eligibility - Who Qualifies | cluster spoke | Portugal HQA visa eligibility | published |

@@ -47,6 +47,16 @@ export const insightGroups: InsightGroup[] = [
         previewImage: '/images/portugal-article-90-residence-permit-preview.webp',
         previewAlt: 'Orange-roofed houses and a funicular below a stone city wall in Porto',
       },
+      {
+        href: '/is-portugal-hqa-visa-legitimate',
+        title: 'Is the Portugal HQA Visa Legitimate - What the Law Says',
+        description:
+          'Is the Portugal HQA visa legitimate? Yes. The route comes from Lei 23/2007. See what the government runs, what private programs add, and how to check a claim.',
+        category: 'Legal',
+        updated: '2026-12-10',
+        previewImage: '/images/is-portugal-hqa-visa-legitimate-preview.webp',
+        previewAlt: 'Pale stone public buildings and an iron railing on a square under a stormy sky',
+      },
     ],
   },
   {

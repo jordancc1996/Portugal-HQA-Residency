@@ -1,0 +1,190 @@
+---
+import Layout from '../layouts/Layout.astro';
+import IntakeForm from '../components/IntakeForm.astro';
+import HeroBanner from '../components/HeroBanner.astro';
+import OfficialFacts from '../components/OfficialFacts.astro';
+
+const title = 'Is the Portugal HQA Visa Legitimate - What the Law Says';
+const metaTitle = `${title} | Portugal HQA Residency`;
+const metaDescription =
+  'Is the Portugal HQA visa legitimate? Yes. The route comes from Lei 23/2007. See what the government runs, what private programs add, and how to check a claim.';
+
+const faqItems = [
+  {
+    question: 'Is the Portugal HQA visa a real government visa?',
+    answer:
+      'Yes. The residence visa and residence permit for highly qualified activity come from Lei 23/2007 and are decided by Portuguese consulates and AIMA.',
+  },
+  {
+    question: 'Is the Portugal HQA visa a scam?',
+    answer:
+      'The route is not. Individual offers can still be misleading, so check any claim about fees, deadlines, or approval against gov.pt, AIMA, or the consulate.',
+  },
+  {
+    question: 'Is any company the official HQA provider?',
+    answer:
+      'No company decides HQA files. Consulates and AIMA do. Agreements with universities or municipalities do not make a private package a government program.',
+  },
+  {
+    question: 'Does the government charge €175,000 for the HQA visa?',
+    answer:
+      'No. The law sets no investment amount. €175,000 is a price commonly quoted by private programs.',
+  },
+  {
+    question: 'Where can I read the law?',
+    answer:
+      'The Diário da República publishes Lei 23/2007 and its amendments. The legal basis for HQA is summarized on the Article 90 residence permit page.',
+  },
+];
+---
+
+<Layout title={metaTitle} description={metaDescription} faqItems={faqItems}>
+  <article>
+    <header>
+      <HeroBanner
+        image="/images/is-portugal-hqa-visa-legitimate.jpg"
+        alt="Pale stone public buildings and an iron railing on a square under a stormy sky"
+        title={title}
+        items={[
+          { href: '/', label: 'Home' },
+          { href: '/portugal-hqa-visa', label: 'Portugal HQA Visa' },
+          { label: 'Is it legitimate' },
+        ]}
+      />
+      <div class="bg-background">
+        <div class="site-container py-24 md:py-32">
+          <p class="max-w-3xl">
+            The Portugal HQA visa is legitimate: it is a residence route set by Lei 23/2007, Portugal’s foreign nationals law, and decided by consulates and AIMA. What people usually mean by the question is narrower: whether a particular package sold under an “HQA” name is official. The route is public law. A package is a private service built on it. This page separates the two and shows how to check any claim against an official source.
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <div class="bg-background-alt">
+      <div class="site-container max-w-3xl py-24 md:py-32">
+        <section>
+          <h2 class="editorial-heading">What the law sets</h2>
+          <p class="mt-6">
+            Lei 23/2007 governs how foreign nationals enter, live in, and leave Portugal. It defines highly qualified activity as work that needs specialized technical skills or an appropriate qualification, usually at degree level. Article 61 provides the residence visa that a consulate issues for that activity, and Article 90 provides the residence permit that AIMA issues once the person is in Portugal. The legal detail is on
+            <a href="/portugal-article-90-residence-permit" class="inline-link">Portugal Article 90 residence permit</a>.
+          </p>
+          <p class="mt-4">
+            The government also publishes the route as a public service.
+            <a href="https://www.gov.pt/servicos/pedir-um-visto-de-residencia-para-o-exercicio-de-atividade-de-investigacao-ou-altamente-qualificada" class="inline-link" rel="noopener" target="_blank">gov.pt</a>
+            describes the residence visa for research or highly qualified activity, lists a 30-day decision period, and says the visa is free of charge.
+          </p>
+        </section>
+
+        <section class="mt-24">
+          <h2 class="editorial-heading">What the government runs and what it does not</h2>
+          <p class="mt-6">
+            The left column is the public route. The right column is what a private package adds on top of it.
+          </p>
+          <div class="compare-scroll mt-10">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th scope="col">Point</th>
+                  <th scope="col">The government route</th>
+                  <th scope="col">A private package</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Legal basis</td>
+                  <td>Lei 23/2007, Articles 61 and 90</td>
+                  <td>None of its own. It is built on the same articles</td>
+                </tr>
+                <tr>
+                  <td>Who decides</td>
+                  <td>The consulate decides the visa and AIMA decides the residence permit</td>
+                  <td>No decision power</td>
+                </tr>
+                <tr>
+                  <td>Price</td>
+                  <td>State fees only. gov.pt lists no consular fee for this visa</td>
+                  <td>A package price set by the seller</td>
+                </tr>
+                <tr>
+                  <td>Name</td>
+                  <td>“Highly qualified activity” in the law</td>
+                  <td>Sometimes sold under a registered “HQA” trademark</td>
+                </tr>
+                <tr>
+                  <td>Tests</td>
+                  <td>Role, host, qualifications, pay where it applies, criminal record, and subsistence</td>
+                  <td>The same tests, unchanged</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <OfficialFacts heading="Official figures" ids={['visa-decision-period', 'consular-visa-fee', 'residence-permit-fee']} />
+        </section>
+
+        <section class="mt-24">
+          <h2 class="editorial-heading">Common claims and what they mean</h2>
+          <p class="mt-6">
+            <strong>“Government-endorsed” or “official partner.”</strong> A company can sign agreements with universities, municipalities, or public agencies. That can be true and still not make its package a government program or change how a file is decided. Ask which body signed what, and read the document.
+          </p>
+          <p class="mt-4">
+            <strong>“Guaranteed approval.”</strong> No one outside the consulate and AIMA can promise a decision. A guarantee usually means a refund term, so read what the contract actually refunds.
+          </p>
+          <p class="mt-4">
+            <strong>“Approved in 30 days.”</strong> The 30-day period applies to the consular decision on the visa, according to gov.pt. It does not cover preparing the file, booking an appointment, or the residence permit stage with AIMA.
+          </p>
+          <p class="mt-4">
+            <strong>“The HQA program.”</strong> The law describes a residence route, not a program. A capitalized or trademarked name tells you who is selling, not who decides.
+          </p>
+        </section>
+
+        <section class="mt-24">
+          <h2 class="editorial-heading">How to check a claim yourself</h2>
+          <p class="mt-6">
+            Every official fact about this route can be traced to one of four public sources.
+          </p>
+          <ul class="mt-6 list-disc space-y-3 pl-6">
+            <li>
+              <a href="https://www.gov.pt/servicos/pedir-um-visto-de-residencia-para-o-exercicio-de-atividade-de-investigacao-ou-altamente-qualificada" class="inline-link" rel="noopener" target="_blank">gov.pt</a>: the government service page for the residence visa, with the decision period and the fee.
+            </li>
+            <li>
+              <a href="https://aima.gov.pt/" class="inline-link" rel="noopener" target="_blank">AIMA</a>: the residence permit rules and the fee table.
+            </li>
+            <li>
+              <a href="https://vistos.mne.gov.pt/" class="inline-link" rel="noopener" target="_blank">The consular visa portal</a>: visa types and consular instructions.
+            </li>
+            <li>
+              <a href="https://diariodarepublica.pt/" class="inline-link" rel="noopener" target="_blank">The Diário da República</a>: the text of Lei 23/2007 and every change to it.
+            </li>
+          </ul>
+          <p class="mt-6">
+            If someone tells you a rule, fee, or deadline applies, ask for the article of law or the official page in writing. If they cannot point to one, treat the claim as marketing. When the package itself is the question, read
+            <a href="/portugal-hqa-investment-program" class="inline-link">Portugal HQA investment program</a>
+            for what a program sells and what it cannot buy.
+          </p>
+        </section>
+
+        <section class="mt-24" aria-label="Legitimacy questions">
+          {
+            faqItems.map((item) => (
+              <div class="mt-10 border-t border-border pt-8 first:mt-0 first:border-t-0 first:pt-0">
+                <p class="font-sans text-base font-semibold text-text-primary">{item.question}</p>
+                <p class="mt-4">{item.answer}</p>
+              </div>
+            ))
+          }
+        </section>
+      </div>
+    </div>
+
+    <section class="bg-cta-tint">
+      <div class="site-container flex flex-col items-start gap-6 py-24 md:py-32">
+        <h2 class="max-w-3xl">Check the source before you sign</h2>
+        <p class="max-w-2xl">
+          This page is informational. It is not legal, tax, or immigration advice. An advisor can help you check whether a claim you have been given matches the law.
+        </p>
+        {/* TODO: no backend yet */}
+        <IntakeForm source="/is-portugal-hqa-visa-legitimate" simple />
+      </div>
+    </section>
+  </article>
+</Layout>
