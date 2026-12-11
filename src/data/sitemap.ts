@@ -58,6 +58,7 @@ export const familyCluster: SitemapLink[] = [
 export const longTermCluster: SitemapLink[] = [
   { href: '/portugal-hqa-visa-permanent-residency', label: 'Permanent residency', role: 'hub' },
   { href: '/portugal-hqa-visa-citizenship', label: 'Citizenship', role: 'spoke' },
+  { href: '/portugal-citizenship-10-years', label: 'Citizenship timing', role: 'spoke' },
 ];
 
 /** Legal counsel and process-support pages. */

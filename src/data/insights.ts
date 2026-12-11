@@ -232,6 +232,16 @@ export const insightGroups: InsightGroup[] = [
         previewImage: '/images/portugal-hqa-visa-citizenship-preview.webp',
         previewAlt: 'People walking through a tall colonnade with polished floors and angled steel supports',
       },
+      {
+        href: '/portugal-citizenship-10-years',
+        title: 'Portugal Citizenship 10 Years - What It Means for HQA Holders',
+        description:
+          'Portugal citizenship 10 years is now the rule for most HQA holders. A May 19, 2026 law raised it from five years, or to seven for EU and CPLP nationals.',
+        category: 'Long-term',
+        updated: '2026-12-11',
+        previewImage: '/images/portugal-citizenship-10-years-preview.webp',
+        previewAlt: 'Clock and carved stone of the Rua Augusta Arch in Lisbon, under a cloudy sky',
+      },
     ],
   },
   {

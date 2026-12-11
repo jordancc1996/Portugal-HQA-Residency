@@ -32,6 +32,8 @@ Site split for long-term status (do not collapse these into one slug):
 
 permanent-residency (later residence status after legal stay) ≠ citizenship (naturalization / nationality file) | passport ≈ naturalization (owned by citizenship, not by permanent-residency)
 
+citizenship (how a naturalization file works; owned by portugal-hqa-visa-citizenship) ≠ citizenship-10-years (the residence period, transition, and counting after Lei Orgânica 1/2026)
+
 Site split for professional support (do not collapse these into one slug):
 
 lawyer (legal advice / representation) ≠ consultant (process and document logistics) ≠ provider (sells a ready-made HQA package and is a party to the contract) | for-americans (US passport and tax overlay; not a separate HQA product) ≠ for-h1b-holders (H-1B status overlay; not a separate HQA product; not the Americans tax page) ≠ alternatives-to-h1b-visas (US visa-alternative query; not the H-1B audience overlay)
@@ -67,6 +69,7 @@ vs-golden-visa ≠ vs-d7 ≠ vs-d2 ≠ vs-digital-nomad-visa ≠ vs-tech-visa �
 | portugal-hqa-visa-children | Portugal HQA Visa Children - Dependent Residence Coverage | cluster spoke | Portugal HQA visa children | published |
 | portugal-hqa-visa-permanent-residency | Portugal HQA Visa Permanent Residency - After Legal Stay | long-term hub | Portugal HQA visa permanent residency | published |
 | portugal-hqa-visa-citizenship | Portugal HQA Visa Citizenship - Naturalization After Residence | long-term spoke | Portugal HQA visa citizenship | published |
+| portugal-citizenship-10-years | Portugal Citizenship 10 Years - What It Means for HQA Holders | long-term spoke | Portugal citizenship 10 years | published |
 | portugal-hqa-visa-for-americans | Portugal HQA Visa for Americans - US Tax and Route Fit | audience | Portugal HQA visa for Americans | published |
 | portugal-hqa-visa-for-h1b-holders | Portugal HQA Visa for H-1B Holders | audience | Portugal HQA visa for H-1B holders | published |
 | alternatives-to-h1b-visas-portugal-hqa | Alternatives to H-1B Visas: The Portugal HQA Program | audience | alternatives to H-1B visas | published |
@@ -106,6 +109,7 @@ vs-golden-visa ≠ vs-d7 ≠ vs-d2 ≠ vs-digital-nomad-visa ≠ vs-tech-visa �
 | portugal-hqa-visa-children | Who counts as a child on this file; Evidence that usually travels with a child; Children and a spouse on the same move |
 | portugal-hqa-visa-permanent-residency | What the timing test actually is; What else the file has to show; Family clocks and the next statute |
 | portugal-hqa-visa-citizenship | Residence years are not a passport; What usually sits in a nationality file; Household members file for themselves |
+| portugal-citizenship-10-years | What changed on May 19, 2026; Who still gets five years; How the 10 years are counted; What else the law asks for; Permanent residence is a separate track |
 | portugal-hqa-visa-for-americans | The host test does not change for a US passport; US tax does not end when you receive a Portuguese card; How Americans usually move the file |
 | portugal-hqa-visa-for-h1b-holders | Why the Portugal HQA Visa May Appeal to H-1B Holders; H-1B vs. Portugal HQA Visa; Can You Explore the Portugal HQA Visa While on H-1B?; Explore Whether You Qualify |
 | alternatives-to-h1b-visas-portugal-hqa | What Is the Portugal HQA Visa?; Why H-1B Holders Should Consider Alternatives; Costs, Process, Timeline and Golden Visa Comparison; Who May Be a Fit?; Explore Your Portugal HQA Visa Options |
@@ -143,7 +147,8 @@ vs-golden-visa ≠ vs-d7 ≠ vs-d2 ≠ vs-digital-nomad-visa ≠ vs-tech-visa �
 | portugal-hqa-visa-spouse | Portugal HQA visa spouse | HQA partner coverage; HQA marriage evidence | Portugal HQA visa family (primary); Portugal HQA visa children (primary) |
 | portugal-hqa-visa-children | Portugal HQA visa children | HQA dependent children; HQA child residence | Portugal HQA visa family (primary); Portugal HQA visa spouse (primary) |
 | portugal-hqa-visa-permanent-residency | Portugal HQA visa permanent residency | HQA legal stay period; HQA long-term residence | Portugal HQA visa renewal (primary); Portugal HQA visa citizenship (primary) |
-| portugal-hqa-visa-citizenship | Portugal HQA visa citizenship | HQA naturalization; Portuguese nationality after HQA | Portugal HQA visa permanent residency (primary); passport (primary) |
+| portugal-hqa-visa-citizenship | Portugal HQA visa citizenship | HQA naturalization; Portuguese nationality after HQA | Portugal HQA visa permanent residency (primary); passport (primary); Portugal citizenship 10 years (primary) |
+| portugal-citizenship-10-years | Portugal citizenship 10 years | HQA 10-year residence clock; Lei Orgânica 1/2026 nationality period; EU and CPLP seven-year nationality | Portugal HQA visa citizenship (primary); Portugal HQA visa permanent residency (primary); passport (primary) |
 | portugal-hqa-visa-for-americans | Portugal HQA visa for Americans | HQA US tax overlay; Americans HQA host test | Portugal HQA visa tax (primary); Golden Visa (primary); Portugal HQA visa for H-1B holders (primary) |
 | portugal-hqa-visa-for-h1b-holders | Portugal HQA visa for H-1B holders | H-1B Portugal residence; Indian and Chinese H-1B Portugal | Portugal HQA visa for Americans (primary); H-1B (as a US employment product primary); Golden Visa (primary); alternatives to H-1B visas (primary) |
 | alternatives-to-h1b-visas-portugal-hqa | alternatives to H-1B visas | H-1B visa alternatives Portugal; Portugal residence for H-1B professionals; highly qualified activity for H-1B holders | Portugal HQA visa for H-1B holders (primary); Portugal HQA visa (primary); Golden Visa (primary); Portugal HQA visa processing time (primary); Portugal HQA visa citizenship (primary) |
@@ -167,3 +172,4 @@ vs-golden-visa ≠ vs-d7 ≠ vs-d2 ≠ vs-digital-nomad-visa ≠ vs-tech-visa �
 | 2026-09-17 | Registered `/portugal-hqa-visa-for-h1b-holders` (OUTCOME A). Distinct from `/portugal-hqa-visa-for-americans` (tax/passport overlay). Specificity token is h1b-holders. |
 | 2026-09-29 | Registered `/insights` (OUTCOME A). Editorial index hub. Does not own any existing article primary. Specificity token is insights. |
 | 2026-09-30 | Registered `/alternatives-to-h1b-visas-portugal-hqa` (OUTCOME B). Overlap with `/portugal-hqa-visa-for-h1b-holders` scored 42: same audience, different primary (alternatives to H-1B visas versus Portugal HQA visa for H-1B holders). Specificity token is alternatives. Cross-linked. H2 "Why H-1B Holders Should Consider Alternatives" overlaps the audience page's appeal section; kept and linked rather than merged. |
+| 2026-12-11 | Registered `/portugal-citizenship-10-years` (OUTCOME B). Overlap with `/portugal-hqa-visa-citizenship` scored 42: that page owns the naturalization file, this page owns the residence period after Lei Orgânica 1/2026. Specificity token is 10-years. The H2 "Residence years are not a passport" stays; one sentence now links here. |

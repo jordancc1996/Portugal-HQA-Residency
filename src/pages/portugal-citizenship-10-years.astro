@@ -1,0 +1,176 @@
+---
+import Layout from '../layouts/Layout.astro';
+import IntakeForm from '../components/IntakeForm.astro';
+import HeroBanner from '../components/HeroBanner.astro';
+import LongTermClusterNav from '../components/LongTermClusterNav.astro';
+
+const title = 'Portugal Citizenship 10 Years - What It Means for HQA Holders';
+const metaTitle = `${title} | Portugal HQA Residency`;
+const metaDescription =
+  'Portugal citizenship 10 years is now the rule for most HQA holders. A May 19, 2026 law raised it from five years, or to seven for EU and CPLP nationals.';
+
+const faqItems = [
+  {
+    question: 'How many years until Portuguese citizenship on an HQA visa?',
+    answer:
+      'Ten years of legal residence for most nationalities, or seven for EU and CPLP nationals, under the law in force since May 19, 2026.',
+  },
+  {
+    question: 'Does the old five-year rule still apply to anyone?',
+    answer:
+      'Only to nationality applications that were already pending on May 19, 2026. Holding a residence permit on that date was not enough.',
+  },
+  {
+    question: 'Do my years on an HQA permit before May 2026 still count?',
+    answer:
+      'Yes, as legal residence, provided all the periods fall within the 12-year window, or 9 years for EU and CPLP nationals.',
+  },
+  {
+    question: 'Does time waiting for my first residence permit count?',
+    answer:
+      'Time counts while you are legally resident under a visa or permit. The rule that counted time from the date a permit was requested was repealed.',
+  },
+  {
+    question: 'Do I need to speak Portuguese to become a citizen?',
+    answer:
+      'Yes. The law requires sufficient knowledge of the Portuguese language and culture, proved by a test or certificate, plus knowledge of citizens\' rights and duties.',
+  },
+];
+---
+
+<Layout title={metaTitle} description={metaDescription} faqItems={faqItems}>
+  <article>
+    <header>
+      <HeroBanner
+        image="/images/portugal-citizenship-10-years.jpg"
+        alt="Clock and carved stone of the Rua Augusta Arch in Lisbon, under a cloudy sky"
+        title={title}
+        position="object-[center_25%]"
+        items={[
+          { href: '/', label: 'Home' },
+          { href: '/portugal-hqa-visa', label: 'Portugal HQA Visa' },
+          { href: '/portugal-hqa-visa-citizenship', label: 'Citizenship' },
+          { label: '10 years' },
+        ]}
+      />
+      <div class="bg-background">
+        <div class="site-container py-24 md:py-32">
+          <p class="max-w-3xl">
+            Portugal citizenship takes 10 years of legal residence for most HQA holders, after Lei Orgânica 1/2026 raised the period from five years on May 19, 2026. Nationals of Portuguese-speaking countries and EU citizens need seven years. The change applies to anyone who had not filed a nationality application before the law took effect, including people who already held an HQA residence permit. This page sets out who is affected, how the years are counted, and what else the law asks for.
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <div class="bg-background-alt">
+      <div class="site-container max-w-3xl py-24 md:py-32">
+        <section>
+          <h2 class="editorial-heading">What changed on May 19, 2026</h2>
+          <div class="compare-scroll mt-10">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th scope="col">Point</th>
+                  <th scope="col">Before May 19, 2026</th>
+                  <th scope="col">From May 19, 2026</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Most nationalities</td>
+                  <td>5 years of legal residence</td>
+                  <td>10 years of legal residence</td>
+                </tr>
+                <tr>
+                  <td>EU and CPLP nationals</td>
+                  <td>5 years of legal residence</td>
+                  <td>7 years of legal residence</td>
+                </tr>
+                <tr>
+                  <td>Start of the clock</td>
+                  <td>Time could run from the date the temporary residence permit was requested</td>
+                  <td>Legal residence only. The request-date rule was repealed</td>
+                </tr>
+                <tr>
+                  <td>Breaks in residence</td>
+                  <td>Not shown here</td>
+                  <td>Periods add up within a window of 12 years, or 9 years for EU and CPLP nationals</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="mt-8">
+            The law is Lei Orgânica n.º 1/2026, published in the <a href="https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996" class="inline-link" rel="noopener" target="_blank">Diário da República</a> on May 18, 2026. It amends Portugal's Nationality Law, Lei n.º 37/81. Article 6 sets the residence period and Article 15 sets how it is counted.
+          </p>
+        </section>
+
+        <section class="mt-24">
+          <h2 class="editorial-heading">Who still gets five years</h2>
+          <p class="mt-6">
+            Only people whose nationality application was already pending when the law took effect. Article 7 of the new law applies the previous version of the Nationality Law to administrative procedures pending on May 19, 2026, and to nothing else.
+          </p>
+          <p class="mt-4">
+            There is no transitional rule for people who were still at the residence stage. If you had held an HQA residence permit for four years on May 19, 2026 and had not applied for nationality, the 10-year rule applies to you. Your existing years still count toward it.
+          </p>
+        </section>
+
+        <section class="mt-24">
+          <h2 class="editorial-heading">How the 10 years are counted</h2>
+          <p class="mt-6">
+            Article 15 counts legal residence: time spent in Portugal with your situation regularized, under any of the titles, visas, or permits in the immigration law. Periods add up whether they are continuous or broken, as long as they all fall within a maximum window of 12 years, or 9 years for EU and CPLP nationals.
+          </p>
+          <p class="mt-4">
+            The old rule that let the clock start on the date you requested your temporary residence permit was repealed, so time spent waiting for a permit no longer counts by default. Keep every card, visa, and renewal receipt, because you will need to prove each period. Long gaps between cards can push early years outside the window.
+          </p>
+        </section>
+
+        <section class="mt-24">
+          <h2 class="editorial-heading">What else the law asks for</h2>
+          <p class="mt-6">
+            Residence time is one requirement among several in Article 6. You also need:
+          </p>
+          <ul class="mt-6 list-disc space-y-3 pl-6">
+            <li>Knowledge of the Portuguese language and culture, shown by a test or a certificate.</li>
+            <li>Knowledge of the fundamental rights and duties that come with Portuguese nationality.</li>
+            <li>No final conviction with an effective prison sentence of more than three years.</li>
+            <li>The means to support yourself.</li>
+          </ul>
+          <p class="mt-6">
+            The accepted tests, certificates, and proof are set in the Nationality Regulation, which the Government was required to update after the law. Check the current list with IRN, the registry office that handles nationality, before you file.
+          </p>
+        </section>
+
+        <section class="mt-24">
+          <h2 class="editorial-heading">Permanent residence is a separate track</h2>
+          <p class="mt-6">
+            Citizenship and permanent residence are different statutes. The nationality law change sets the path to a Portuguese passport. It does not set the rules for permanent residence, which sit in the immigration law. Many HQA holders look at permanent residence first, and the steps are on <a href="/portugal-hqa-visa-permanent-residency" class="inline-link">HQA visa permanent residency</a>. How a naturalization file is put together is on <a href="/portugal-hqa-visa-citizenship" class="inline-link">HQA visa citizenship</a>.
+          </p>
+        </section>
+
+        <section class="mt-24" aria-label="Citizenship timing questions">
+          {
+            faqItems.map((item) => (
+              <div class="mt-10 border-t border-border pt-8 first:mt-0 first:border-t-0 first:pt-0">
+                <p class="font-sans text-base font-semibold text-text-primary">{item.question}</p>
+                <p class="mt-4">{item.answer}</p>
+              </div>
+            ))
+          }
+        </section>
+
+        <LongTermClusterNav current="/portugal-citizenship-10-years" />
+      </div>
+    </div>
+
+    <section class="bg-cta-tint">
+      <div class="site-container flex flex-col items-start gap-6 py-24 md:py-32">
+        <h2 class="max-w-3xl">Count your years against the law in force</h2>
+        <p class="max-w-2xl">
+          This page is informational. It is not legal, tax, or immigration advice. An advisor can map your residence history against the 2026 rules before you plan around a date.
+        </p>
+        {/* TODO: no backend yet */}
+        <IntakeForm source="/portugal-citizenship-10-years" simple />
+      </div>
+    </section>
+  </article>
+</Layout>
