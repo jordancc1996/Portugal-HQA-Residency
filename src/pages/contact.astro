@@ -41,6 +41,10 @@ const metaDescription =
             {office.streetAddress}<br />
             {office.postalCode} {office.addressLocality}, {office.countryName}
           </address>
+          <p class="mt-2">{office.visitingNote}</p>
+          <p class="mt-4">
+            To arrange a visit, send an inquiry with the form above and mention that you would like to meet at the office.
+          </p>
           <p class="mt-4">
             <a href={office.mapUrl} class="inline-link" target="_blank" rel="noopener">View on map</a>
           </p>
