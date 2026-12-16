@@ -2,6 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import HeroBanner from '../components/HeroBanner.astro';
 import InquiryForm from '../components/InquiryForm.astro';
+import { office } from '../data/office';
 
 const title = 'Contact - Portugal HQA Residency Inquiry';
 const metaTitle = `${title} | Portugal HQA Residency`;
@@ -33,6 +34,17 @@ const metaDescription =
     <div class="bg-background-alt">
       <div class="site-container max-w-3xl py-24 md:py-32">
         <InquiryForm />
+        <section>
+          <h2 class="editorial-heading mt-16">Our office</h2>
+          <address class="mt-6 not-italic">
+            Portugal HQA Residency<br />
+            {office.streetAddress}<br />
+            {office.postalCode} {office.addressLocality}, {office.countryName}
+          </address>
+          <p class="mt-4">
+            <a href={office.mapUrl} class="inline-link" target="_blank" rel="noopener">View on map</a>
+          </p>
+        </section>
         <p class="mt-16 max-w-2xl">
           For the permit itself, start from the
           <a href="/portugal-hqa-visa" class="inline-link">Portugal HQA visa</a>

@@ -1,3 +1,5 @@
+import { office } from '../data/office';
+
 export const SITE_ORIGIN = (
   typeof import.meta.env.PUBLIC_SITE_URL === 'string' && import.meta.env.PUBLIC_SITE_URL
     ? import.meta.env.PUBLIC_SITE_URL
@@ -34,6 +36,14 @@ export function organizationJsonLd(origin = SITE_ORIGIN) {
     '@id': `${origin}/#organization`,
     name: SITE_NAME,
     url: `${origin}/`,
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: office.streetAddress,
+      postalCode: office.postalCode,
+      addressLocality: office.addressLocality,
+      addressRegion: office.addressRegion,
+      addressCountry: office.addressCountry,
+    },
   };
 }
 

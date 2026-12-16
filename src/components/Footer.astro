@@ -1,5 +1,6 @@
 ---
 import Wordmark from './Wordmark.astro';
+import { office } from '../data/office';
 
 const socialLinks = [
   { name: 'LinkedIn', href: '#' },
@@ -131,6 +132,21 @@ const socialLinks = [
       </div>
       <div class="col-span-full md:col-span-3">
         <h3 class="text-stone-400">Contact</h3>
+        <address class="mt-4 not-italic font-sans text-stone-300">
+          Portugal HQA Residency<br />
+          {office.streetAddress}<br />
+          {office.postalCode} {office.addressLocality}, {office.countryName}
+        </address>
+        <p class="mt-4">
+          <a
+            href={office.mapUrl}
+            class="font-sans text-stone-400 transition-colors duration-150 ease-out hover:text-white focus-visible:text-white"
+            target="_blank"
+            rel="noopener"
+          >
+            View on map
+          </a>
+        </p>
         <p class="mt-4">
           {/* RTL FLAG: the → glyph is physical, not a logical "forward" arrow. */}
           <a
